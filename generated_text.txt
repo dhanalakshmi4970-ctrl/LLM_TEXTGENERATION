@@ -1,0 +1,15 @@
+TEXT GENERATION USING HUGGING FACE
+==================================================
+
+PROMPT:
+Artificial Intelligence is
+
+GENERATED TEXT:
+Artificial Intelligence is no new concept. The concept is based on a set of principles implemented in a program. The principles are designed to develop a user interface that allows developers to integrate the capabilities of their own program.
+
+
+
+
+
+The concept of artificial intelligence is based on a set of principles implemented in a program. The principles are designed to develop a user interface that allows developers to integrate the capabilities of their own program.
+The concept of artificial intelligence is based on a set of principles implemented in a program
